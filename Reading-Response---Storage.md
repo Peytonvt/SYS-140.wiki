@@ -1,0 +1,1 @@
+In this weeks reading we read about a couple of different technical topics. We read about Hard Drives, SSD's, Hard Drive Interfaces, Hard Drive Preparation, and Fault Tolerance. This weeks reading was pretty straight forward. I gauged a lot from it and had some interesting takeaways but overall it was really smooth. 
