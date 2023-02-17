@@ -1,2 +1,11 @@
 In todays lab we used a couple of built in software tools inside of windows. We used this tools to gain experience setting up, examining, and fixing drive volumes and file systems. During todays lab we used a built in windows tool called Disk Management. Disk Management is a tool that allows the user to take a look at drives and partitions inside of the their machine. Disk Management allows you to work on the drives if necessary and also gives you important information, like partition type, file format, space left, etc. Using the Disk Management tool, we took a look at our physical drives inside our computer, and found information such as, drive details, partition sizes, drive letters, and more. Using this tool helped us to gain more information on storage all around. Secondly we used command prompt to run a command called disk part. Using disk part we were able to see physical disks that were not removable inside our machines. We looked at information pertaining to these drives such as Drive Letter, File System. Size, and Status. All of this information can be very useful when troubleshooting drives. We also looked at specific volumes inside of partitions as well. Lastly we used a command called CHKDSK, to check our disks for errors and crashing. Overall this lab went very smoothly and was a great use of class time. Lots of takeaways such as things like file systems and partition sizes. Ready for the next lab!!
 ![image](https://user-images.githubusercontent.com/122904217/219785127-845bce27-29f2-49f8-b6f5-dadf6607f410.png)
+**Definitions:**
+file system:
+**a method and data structure that the operating system uses to control how data is stored and retrieved. Without a file system data placed into storage would be one large body of data stored in a big mess.**
+physical disk:
+**the hardware unit within a computer, laptop, or server that stores data**
+volume:
+**logical drive is a single accessible storage area within a single file system.**
+partition:
+**a logical division of a hard disk that is treated as a separate unit by operating systems and file systems.**
