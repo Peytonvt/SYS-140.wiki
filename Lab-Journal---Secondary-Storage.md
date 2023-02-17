@@ -4,8 +4,8 @@ In todays lab we used a couple of built in software tools inside of windows. We 
 * file system:
 * **a method and data structure that the operating system uses to control how data is stored and retrieved. Without a file system data placed into storage would be one large body of data stored in a big mess.**
 * physical disk:
-* **the hardware unit within a computer, laptop, or server that stores data**
+ **the hardware unit within a computer, laptop, or server that stores data**
 * volume:
-* **logical drive is a single accessible storage area within a single file system.**
+ **logical drive is a single accessible storage area within a single file system.**
 * partition:
-* **a logical division of a hard disk that is treated as a separate unit by operating systems and file systems.**
+ **a logical division of a hard disk that is treated as a separate unit by operating systems and file systems.**
