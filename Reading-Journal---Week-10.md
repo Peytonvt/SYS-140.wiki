@@ -1,7 +1,6 @@
 In this weeks reading we learned about a lot of new technical commands and systems and how some of these systems function. Some of the topics we learned about from this weeks reading are as follows, Scripting, Command Prompts, MD and RD commands, Del and Type commands, Copying files, Attrib command, Powershell, and why it is important to learn these technical skills. Below is a list of some of the different topics discussed above and some more information about each topic. 
 
 What is a command shell?
-
 An interface where a user has access to a command line. The user can run commands to access directories, and do things like delete files or run various commands. 
 
 What is a script?
